@@ -1,0 +1,131 @@
+---
+---
+
+// Nel repository va in assets/css/style.scss. Le due righe vuote qui sopra servono a Jekyll per compilarlo.
+@import "{{ site.theme }}";
+
+// Tema scuro, con i colori della schermata iniziale del programma (app/avvio/avvio.css).
+:root {
+  --fondo:    #17202b;
+  --riquadro: rgba(27, 37, 49, 0.93);
+  --testo:    #eef2f6;
+  --spento:   #a9b6c5;
+  --accento:  #f7b95c;
+  --titolo:   #f0a63a;
+  --tenue:    #2b394a;
+  --bordo:    #40526a;
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--fondo) url("../../sfondo.png") center top / cover no-repeat fixed;
+  color: var(--testo);
+}
+
+.markdown-body {
+  margin-top: 4rem;
+  margin-bottom: 4rem;
+  padding: 2rem 2.25rem;
+  border: 1px solid var(--bordo);
+  border-radius: 10px;
+  background: var(--riquadro);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  color: var(--testo);
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3 {
+  color: var(--titolo);
+  border-bottom: 0;
+}
+
+.markdown-body h1 { margin-bottom: 1.2rem; }
+.markdown-body h1 a { color: inherit; }
+
+.markdown-body h2 {
+  margin-bottom: 0.3rem;
+  clear: both; // o il primo nome di lingua si incastrerebbe di fianco al logo
+}
+
+.markdown-body h3 {
+  margin-top: 1.6rem;
+  margin-bottom: 0.4rem;
+  font-size: 1.05rem;
+}
+
+.markdown-body hr {
+  height: 1px;
+  background-color: var(--bordo);
+  clear: both;
+}
+
+.markdown-body p,
+.markdown-body li,
+.markdown-body strong { color: var(--testo); }
+
+.markdown-body a { color: var(--accento); }
+
+.markdown-body .occhiello {
+  font-size: 1.15rem;
+  line-height: 1.5;
+}
+
+.markdown-body .rimandi {
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.markdown-body .separatore {
+  color: var(--spento);
+  font-weight: 400;
+}
+
+.markdown-body .avvertenza {
+  margin-top: 1.4rem;
+  padding: 0.7rem 0.95rem;
+  border-left: 3px solid var(--titolo);
+  background: var(--tenue);
+}
+
+// Lo scaricamento dell'app Android: verde, come i pulsanti del programma che avviano qualcosa.
+.markdown-body .scarica a {
+  display: inline-block;
+  padding: 0.55rem 1.1rem;
+  border-radius: 6px;
+  background: #1b8049;
+  color: #fff;
+  font-weight: 600;
+}
+
+.markdown-body .scarica a:hover {
+  background: #229a59;
+  text-decoration: none;
+}
+
+.logo-vis-k {
+  float: left;
+  width: 76px;
+  height: auto;
+  margin: 0.2rem 1.1rem 0.6rem 0;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.markdown-body p:has(> .logo-vis-k) { margin: 0; }
+
+.markdown-body .schermata {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1rem 0 0.5rem;
+  border: 1px solid var(--bordo);
+  border-radius: 8px;
+}
+
+.markdown-body .lingue {
+  clear: both;
+  font-size: 1.05rem;
+  line-height: 2;
+  color: var(--spento);
+}
