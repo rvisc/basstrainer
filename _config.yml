@@ -1,0 +1,8 @@
+# La pagina pubblica di BassTrainer: https://rvisc.github.io/basstrainer/
+
+# Uguale al titolo di README.md, altrimenti il tema Primer disegna una seconda intestazione.
+title: BassTrainer
+description: Lo spartito del basso, dai tuoi brani
+
+# Il nome del tema serve anche ad assets/css/style.scss, che lo importa.
+theme: jekyll-theme-primer
